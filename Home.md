@@ -1,5 +1,5 @@
 <p align="center">
-<img src=https://github.com/Oshlack/Clinker/blob/master/docs/logo.jpg height=100/>  
+<img src=https://github.com/Oshlack/Clinker/blob/master/docs/logo.jpg height=80/>  
 </p>
 
 # Welcome to Clinker!
