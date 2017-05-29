@@ -1,15 +1,15 @@
 <p align="center">
-<img src=https://github.com/Oshlack/Clinker/blob/master/docs/logo.jpg height=80/>  
+<img src="https://github.com/Oshlack/Clinker/blob/master/docs/logo.jpg" height=80/>  
 </p>
 
 # Welcome to Clinker!
 
-Clinker is a bioinformatics pipeline that generates a superTranscriptome from popular fusion finder outputs (JAFFA, tophatFusion, SOAP, deFUSE, etc), that can be then be either viewed in genome viewers such as [IGV](http://software.broadinstitute.org/software/igv/) or through the included plotting feature.
+Clinker is a bioinformatics pipeline that generates a superTranscriptome from popular fusion finder outputs (JAFFA, tophatFusion, SOAP, deFUSE, Pizzly, etc), that can be then be either viewed in genome viewers such as [IGV](http://software.broadinstitute.org/software/igv/) or through the included plotting feature developed with GViz.
 
 ## Background 
 
 ### Fusions
-Inter-chromosomal translocation can result in a fusion between two genes, which in turn, can be oncogenic or have tumour suppressing regions excised. Such fusions are therefore indicative of cancers such as chronic myelogenous leukemia (CML), acute lymphoblastic leukemia (ALL) and acute myelogenous leukemia (AML), and are therefore a subject of keen interest.
+Genomic structural abnormalities, such as the translocation between and within chromosomes, is common in cancer and can result in the fusion of two genes which then function as an oncogenic driver. Such fusions are therefore indicative of cancers such as Chronic Myelogenous Leukaemia (CML), Acute Lymphoblastic Leukaemia (ALL) and Acute Myelogenous Leukaemia (AML), and are therefore a subject of keen interest.
 
 Clinker visualises such fusions for simple, quick recognition of canonical or novel forms. Clinker allows the uses the to explore the potential oncogenic fusions in IGV as well as producing publication ready figures.
 
