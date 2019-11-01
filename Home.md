@@ -27,4 +27,4 @@ Wow... Fine. Have a look at a BCR-ABL1 fusion output created by the customised G
 
 ## How do I run this?
 Run through the pipeline with our tutorials and generate your own BCR:ABL1 image.
-Or visit the [running the pipeline](https://github.com/Oshlack/Clinker/wiki/Running-the-pipeline) page for a breakdown on how the various stages in the pipeline works.
+Or visit the [running the pipeline](https://github.com/Oshlack/Clinker/wiki/4.-Running-the-pipeline) page for a breakdown on how the various stages in the pipeline works.
