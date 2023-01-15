@@ -4,8 +4,6 @@
 
 # Welcome to Clinker!
 
-**Note: Responses to issues may be slow/sporadic/non-existent as I'm working in a new field. I'll do my best!**
-
 Clinker is a bioinformatics pipeline that generates a superTranscriptome from popular fusion finder outputs (JAFFA, tophatFusion, SOAP, deFUSE, Pizzly, etc), that can be then be either viewed in genome viewers such as [IGV](http://software.broadinstitute.org/software/igv/) or through the included plotting feature developed with GViz.
 
 ## Background 
