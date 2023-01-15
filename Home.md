@@ -4,6 +4,8 @@
 
 # Welcome to Clinker!
 
+**Note: Responses to issues may be slow/sporadic/non-existent as I'm working in a new field. I'll do my best!**
+
 Clinker is a bioinformatics pipeline that generates a superTranscriptome from popular fusion finder outputs (JAFFA, tophatFusion, SOAP, deFUSE, Pizzly, etc), that can be then be either viewed in genome viewers such as [IGV](http://software.broadinstitute.org/software/igv/) or through the included plotting feature developed with GViz.
 
 ## Background 
@@ -22,7 +24,7 @@ The Clinker pipeline creates superTranscripts through combining the coding seque
 Wow... Fine. Have a look at a BCR-ABL1 fusion output created by the customised GViz script. The purple line indicates the fusion splice junctions.
 
 <p align="center">
-<img src="https://github.com/Oshlack/Clinker/blob/master/docs/BCR_ABL1_example.jpg" />  
+<img src="https://github.com/Oshlack/Clinker/blob/master/docs/BCR_ABL1_example.png" />  
 </p>
 
 ## How do I run this?
